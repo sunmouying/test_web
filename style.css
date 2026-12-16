@@ -1,0 +1,60 @@
+body{
+    background-image:url(CG_342_2.png) ;
+    background-repeat: no-repeat;
+    background-position: center;       /* 居中 */
+    background-size: cover;          
+    /* background-color: #f0f2f5; */
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 输入的内容样式。用了class*/
+.input{
+    /* 边框 */
+    border: 1px solid #ccc;
+    /* 内边距*/
+    padding: 10px 12px;
+    /* 圆角半径 */
+    border-radius: 10px;
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 25px; /* 加这句，和下面拉开距离 */
+    /* text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); */
+}
+
+/* 卡片的样式。用了class*/
+.card{
+    background-color: white;
+    width: 380px;
+    /* height: 200px; */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2{
+    color:black;
+}
+
+button{
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #0056b3;
+}
+
+button:active{
+    transform: scale(0.97);
+}
